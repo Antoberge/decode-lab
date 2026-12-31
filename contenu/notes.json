@@ -1,0 +1,328 @@
+[
+ {
+  "slug": "abstentionnistes",
+  "date": "2026-12-14",
+  "titre": "Du désenchantement à la colère ? Le réservoir d'abstentionnistes qui fera les élections de 2027",
+  "sous_titre": "Qui sont les électeurs qui ne votent pas, et que feront-ils en 2027 ? Du monde du travail à l'ensemble des inscrits",
+  "resume": "Plus d'un inscrit sur quatre s'est abstenu au premier tour de 2022. La note décrit ces électeurs, au travail et dans la vie, et ce qu'ils ont fait de leur voix en 2024.",
+  "auteurs": [
+   {
+    "nom": "Yann Algan",
+    "affiliation": "HEC Paris et CEPREMAP"
+   },
+   {
+    "nom": "Antonin Bergeaud",
+    "affiliation": "HEC Paris et LIFT"
+   },
+   {
+    "nom": "Valentin Auplat de Lustrac",
+    "affiliation": "HEC Paris et LIFT"
+   }
+  ],
+  "serie": "Notes de l'Observatoire du Bien-être, n° 2026-24, CEPREMAP",
+  "pdf": "https://www.cepremap.fr/depot/2026/12/2026-24-Abstentionnistes-1.pdf",
+  "pages": 12,
+  "page_externe": {
+   "nom": "Page de la note au CEPREMAP",
+   "url": "https://www.cepremap.fr/2026/12/du-desenchantement-a-la-colere-le-reservoir-dabstentionnistes-qui-fera-les-elections-de-2027/"
+  },
+  "citation": "Yann Algan, Antonin Bergeaud, Valentin Auplat de Lustrac, « Du désenchantement à la colère ? Le réservoir d'abstentionnistes qui fera les élections de 2027 », Observatoire du bien-être du Cepremap, n° 2026-24, 14/12/2026.",
+  "bibtex": {
+   "type": "techreport",
+   "institution": "Observatoire du Bien-être, CEPREMAP",
+   "number": "2026-24"
+  },
+  "a_retenir": [
+   [
+    "Un réservoir décisif.",
+    "Plus d'un inscrit sur quatre s'est abstenu au premier tour de 2022. Depuis, 30 % des Français se disent en colère, contre 16 % à l'automne 2021, et l'intention d'aller voter progresse."
+   ],
+   [
+    "Un désenchantement, pas une révolte.",
+    "Ceux qui n'ont voté pour aucun candidat en 2022 sont moins satisfaits de leur vie, se sentent moins reconnus au travail et font moins confiance. Ils ne sont pas plus en colère que les autres."
+   ],
+   [
+    "Deux réservoirs, deux histoires.",
+    "La moitié des abstentionnistes restent proches d'un parti et décrochent par l'isolement. L'autre moitié, les sans-parti, se défient des institutions depuis au moins 2015."
+   ],
+   [
+    "Le test de 2024.",
+    "La droite radicale a ramené aux urnes deux tiers de ses abstentionnistes. Les sans-parti revenus voter ont choisi le RN à 19 %, contre 32 % des électeurs fidèles, et le vote blanc ou nul à 21 %."
+   ],
+   [
+    "La question de 2027.",
+    "Un tiers des sans-parti ont un profil d'opinion proche de la droite radicale. Si la colère de 2026 les atteint, le scénario allemand devient plausible."
+   ]
+  ],
+  "figure_accueil": {
+   "figure": 2,
+   "series": [
+    0,
+    2
+   ]
+  },
+  "figures": [
+   {
+    "type": "lignes",
+    "message": "Les sans-parti étaient déjà loin des urnes six mois avant le scrutin.",
+    "titre": "Certitude d'aller voter pendant la campagne de 2022 (0 à 10)",
+    "note": "Groupes définis par le vote au premier tour d'avril 2022. Moyennes pondérées. Lecture : en octobre 2021, les sans-parti qui se sont ensuite abstenus se disaient certains d'aller voter à 4,6 sur 10 en moyenne. Source : Enquête électorale française (CEVIPOF), vagues d'octobre 2021 à avril 2022. Figure 8 de la note.",
+    "bornes": [
+     3,
+     10
+    ],
+    "reperes": [
+     4,
+     6,
+     8,
+     10
+    ],
+    "categories": [
+     "oct. 21",
+     "déc. 21",
+     "janv. 22",
+     "févr. 22",
+     "fin févr.",
+     "mi-mars",
+     "fin mars",
+     "début avr."
+    ],
+    "series": [
+     {
+      "nom": "Ont voté pour un candidat",
+      "couleur": "ardoise",
+      "valeurs": [
+       9.1,
+       9.1,
+       9.2,
+       9.2,
+       9.3,
+       9.3,
+       9.3,
+       9.4
+      ]
+     },
+     {
+      "nom": "Sans-parti, vote blanc ou nul",
+      "couleur": "teal",
+      "valeurs": [
+       8.0,
+       7.8,
+       8.3,
+       8.1,
+       8.1,
+       8.2,
+       8.3,
+       8.2
+      ]
+     },
+     {
+      "nom": "Abstentionnistes proches d'un parti",
+      "couleur": "ocre",
+      "valeurs": [
+       7.1,
+       6.8,
+       7.1,
+       6.9,
+       6.7,
+       6.6,
+       6.3,
+       5.8
+      ]
+     },
+     {
+      "nom": "Abstentionnistes sans parti",
+      "couleur": "prune",
+      "valeurs": [
+       4.6,
+       4.3,
+       5.4,
+       4.8,
+       4.7,
+       4.4,
+       4.4,
+       3.5
+      ]
+     }
+    ]
+   },
+   {
+    "type": "barres",
+    "message": "Les sans-parti revenus aux urnes en 2024 ont peu voté RN et beaucoup voté blanc.",
+    "titre": "Vote au premier tour des législatives de 2024 (%)",
+    "note": "Vote de 2022 rappelé deux ans plus tard. Données pondérées ; les autres votes ne sont pas représentés. Lecture : parmi les sans-parti abstentionnistes en 2022 qui ont voté en 2024, 21 % ont voté blanc ou nul. Source : Enquête électorale française (CEVIPOF), vague de juillet 2024. Figure 9 de la note.",
+    "categories": [
+     "Nouveau Front populaire",
+     "Ensemble",
+     "LR et divers droite",
+     "RN et alliés",
+     "Blanc ou nul"
+    ],
+    "series": [
+     {
+      "nom": "Ont voté en 2022 et en 2024",
+      "couleur": "ardoise",
+      "valeurs": [
+       29,
+       22,
+       10,
+       32,
+       3
+      ]
+     },
+     {
+      "nom": "Abstentionnistes de 2022 proches d'un parti, revenus voter",
+      "couleur": "ocre",
+      "valeurs": [
+       36,
+       18,
+       5,
+       34,
+       4
+      ]
+     },
+     {
+      "nom": "Abstentionnistes de 2022 sans parti, revenus voter",
+      "couleur": "prune",
+      "valeurs": [
+       24,
+       17,
+       10,
+       19,
+       21
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "politique-au-travail",
+  "date": "2026-02-01",
+  "quand": "Février 2026",
+  "titre": "La politique au travail : vécu en entreprise et fractures politiques des salariés en France",
+  "sous_titre": "Enquête auprès de 3 900 salariés du privé, 2024-2025",
+  "resume": "Une enquête auprès de 3 900 salariés du privé relie ce qu'ils vivent dans leur entreprise, confiance, reconnaissance, isolement, à leur proximité partisane.",
+  "auteurs": [
+   {
+    "nom": "Yann Algan",
+    "affiliation": "HEC Paris"
+   },
+   {
+    "nom": "Antonin Bergeaud",
+    "affiliation": "HEC Paris et LIFT"
+   },
+   {
+    "nom": "Camille Frouard",
+    "affiliation": "HEC Paris et ENSAE"
+   }
+  ],
+  "serie": "Policy Note HEC, reprise dans les LIFT Working Papers, n° 2026-01",
+  "pdf": "https://heclift.github.io/website/files/papers/politique-travail.pdf",
+  "pages": 35,
+  "page_externe": {
+   "nom": "Page de la note sur le site du LIFT",
+   "url": "https://heclift.github.io/website/pubs/politique-travail/"
+  },
+  "citation": "Algan, Y., A. Bergeaud et C. Frouard (2026), « La politique au travail : vécu en entreprise et fractures politiques des salariés en France », LIFT Working Paper 2026-01, HEC Paris.",
+  "bibtex": {
+   "type": "techreport",
+   "institution": "LIFT, HEC Paris",
+   "number": "2026-01"
+  },
+  "a_retenir": [
+   [
+    "Le lien social dans l'entreprise.",
+    "La qualité des relations vécues au quotidien sépare les électorats au travail, davantage que le salaire ou la catégorie socioprofessionnelle."
+   ],
+   [
+    "Le salarié proche du RN.",
+    "Il fait davantage confiance à l'entreprise que le salarié proche de la gauche radicale, mais se défie de ses collègues et se trouve isolé. Il souffre surtout du manque de promotion et de reconnaissance."
+   ],
+   [
+    "Le salarié proche de LFI.",
+    "Il se méfie de la direction et fait confiance à ses collègues. Il attend du sens de son travail, et sa déception vient de là."
+   ],
+   [
+    "Deux électorats au sein du RN.",
+    "Environ 60 % de ses sympathisants vont bien au travail, 40 % vont mal. Leurs profils sociaux sont proches, leurs relations de travail diffèrent."
+   ],
+   [
+    "Les sans-affiliation.",
+    "Un tiers des salariés ne se sentent proches d'aucun parti. Aussi isolés que les sympathisants du RN, ils n'expriment ni colère ni espoir, et la plupart ne votent pas."
+   ]
+  ],
+  "figure_accueil": {
+   "figure": 1,
+   "series": [
+    0,
+    1
+   ]
+  },
+  "figures": [
+   {
+    "type": "barres",
+    "message": "La proximité avec le RN est la plus forte chez les ouvriers, et présente dans toutes les catégories.",
+    "titre": "Proximité partisane des salariés du privé, par catégorie socioprofessionnelle (%)",
+    "note": "Les autres partis ne sont pas représentés. Lecture : 35 % des ouvriers se sentent proches du RN et 34 % d'aucun parti. Champ : 3 673 salariés du privé ayant répondu à la question sur la proximité partisane. Source : enquête Bilendi, 2024-2025. Figure 1 bis de la note.",
+    "categories": [
+     "Cadres",
+     "Professions intermédiaires",
+     "Employés",
+     "Ouvriers"
+    ],
+    "series": [
+     {
+      "nom": "Proches du RN",
+      "couleur": "prune",
+      "valeurs": [
+       14,
+       22,
+       25,
+       35
+      ]
+     },
+     {
+      "nom": "Proches d'aucun parti",
+      "couleur": "ardoise",
+      "valeurs": [
+       26,
+       33,
+       38,
+       34
+      ]
+     }
+    ]
+   },
+   {
+    "type": "ecarts",
+    "decimales": 2,
+    "message": "L'écart entre aspirations et réalité est le plus grand chez les salariés proches de LFI.",
+    "titre": "Indice de frustration au travail, selon la proximité partisane",
+    "note": "Moyenne, sur six dimensions du travail, de l'écart entre ce que le salarié attend et ce dont il est satisfait. Un indice positif signale des attentes supérieures à la satisfaction. Lecture : l'indice vaut +0,11 chez les salariés proches de LFI et −0,17 chez ceux proches de Renaissance. Source : enquête Bilendi, 2024-2025. Figure 6 de la note.",
+    "categories": [
+     "LFI",
+     "RN",
+     "Aucun parti",
+     "PS",
+     "LR",
+     "Renaissance"
+    ],
+    "series": [
+     {
+      "nom": "Indice de frustration",
+      "couleur": "prune",
+      "valeurs": [
+       0.11,
+       0.05,
+       0,
+       0,
+       -0.07,
+       -0.17
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

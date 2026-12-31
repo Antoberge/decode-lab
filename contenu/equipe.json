@@ -1,0 +1,18 @@
+[
+ {
+  "nom": "Yann Algan",
+  "role": "Directeur",
+  "photo": "yann-algan.jpg",
+  "bio": "Professeur d'économie à HEC Paris, membre du Conseil d'analyse économique. Ses recherches portent sur la confiance, le bien-être dans les organisations et l'évaluation des politiques publiques.",
+  "page": "https://www.yann-algan.com/",
+  "email": "algan@hec.fr"
+ },
+ {
+  "nom": "Antonin Bergeaud",
+  "role": "Membre",
+  "photo": "antonin-bergeaud.jpg",
+  "bio": "Professeur associé au département d'Économie de HEC Paris et chercheur affilié au Centre for Economic Performance de la LSE, au CEPR et à l'Innovation Lab du Collège de France. Ses recherches portent sur la croissance de long terme, la dynamique de la productivité et le rôle de l'innovation dans la diffusion des connaissances. Lauréat du Prix du Meilleur Jeune Économiste 2025 (Le Monde / Cercle des Économistes).",
+  "page": "https://sites.google.com/site/abergeaudeco/home",
+  "email": "bergeaud@hec.fr"
+ }
+]
