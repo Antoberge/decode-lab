@@ -138,7 +138,8 @@ def lien_equipe(racine):
 def sigle():
     """Ce que veut dire DECODE ; dans la maquette, la place est signalée tant que contenu/site.json ne le dit pas."""
     if SITE["sigle"]:
-        return f'<p class="sigle"><b>{t(SITE["nom"])}</b> {t(SITE["sigle"])}</p>'
+        initiales = re.sub(r"([A-ZÉ])", r"<i>\1</i>", t(SITE["sigle"]))
+        return f'<p class="sigle"><b>{t(SITE["nom"])}</b> {initiales}</p>'
     return f'<p class="sigle"><b>{t(SITE["nom"])}</b> <mark>signification du sigle à compléter</mark></p>' if APERCU else ""
 
 

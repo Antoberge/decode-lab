@@ -55,6 +55,7 @@ nav{display:flex;flex-wrap:wrap;gap:0 26px;font-size:17px}nav a{text-decoration:
 .propos h2{color:#fff}.propos p{font-size:clamp(18px,1.7vw,21px);max-width:36em}.propos p+p{margin-top:16px}
 
 .sigle{font-size:clamp(18px,1.9vw,22px);line-height:1.4;color:var(--gris);margin-top:22px;max-width:38em}.sigle b{font:700 .95em var(--sans);letter-spacing:.12em;color:var(--prune);margin-right:.35em}
+.sigle i{font-style:normal;color:var(--prune)}
 mark{background:#f3e6cc;color:var(--encre);padding:1px 6px}
 
 /* figures */

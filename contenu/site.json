@@ -1,6 +1,6 @@
 {
   "nom": "DECODE",
-  "sigle": "",
+  "sigle": "Démocratie, Émotions, Confiance, Opinions et Dynamiques Économiques",
   "adresse": "https://antoberge.github.io/decode-lab",
   "visible_moteurs": false,
   "annoncer_a_paraitre": true,
@@ -8,7 +8,7 @@
   "titre": "Notes de recherche sur le travail, la confiance et le vote",
   "description": "Notes de recherche sur le travail, la confiance, le vote et les institutions, à partir d'enquêtes et de données publiques.",
   "a_propos": [
-    "DECODE est un laboratoire de recherche animé par Yann Algan avec le CEPREMAP. Il étudie le travail, la confiance, le vote et les institutions en France, à partir d'enquêtes et de données publiques.",
+    "DECODE (Démocratie, Émotions, Confiance, Opinions et Dynamiques Économiques) est un laboratoire de recherche animé par Yann Algan avec le CEPREMAP. Il étudie le travail, la confiance, le vote et les institutions en France, à partir d'enquêtes et de données publiques.",
     "Chaque note a sa page : l'essentiel en cinq points, les figures principales avec leurs données, le PDF et la citation."
   ],
   "avertissement": "Les opinions exprimées n'engagent que leurs auteurs et ne représentent pas la position de leurs employeurs et institutions."
